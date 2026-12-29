@@ -1,0 +1,11 @@
+state/
+models/
+datasets/
+jobs/
+reviewed/
+logs/
+weights/
+reports/
+__pycache__/
+.venv*/
+*.secret

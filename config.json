@@ -1,0 +1,12 @@
+{
+  "lab3": "course_data/lab3",
+  "python": "python",
+  "seed": 20261116,
+  "round_pages": 20,
+  "yolo_epochs": 15,
+  "ocr_epochs": 4,
+  "image_size": 512,
+  "port": 7870,
+  "initial_deployment": "feedback_r3",
+  "label_studio_url": "http://127.0.0.1:8080"
+}
